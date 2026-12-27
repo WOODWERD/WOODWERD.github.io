@@ -2,6 +2,10 @@
 
 What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
 
+## x0.1.1 · 2026-12-27
+- Set up GitHub lists all 11 tools that can use a repo of yours, with what each one keeps there. It listed two.
+- It no longer says every tool works without GitHub. Photo Ctrl, Filament Ctrl and Next Ctrl need a repo.
+
 ## x0.1.0 · 2026-12-27
 - The front page now shows every tool, sorted by what you want to do: track, label, print, review, control or plan. Each one says what it does, what you need, how finished it is and which tools it works with.
 - Use them together shows the four places where one tool hands its work to the next.
