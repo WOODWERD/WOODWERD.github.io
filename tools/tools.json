@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    {"id": "track", "name": "Track it", "say": "What you own, and where it is.", "alt": "Six tool boxes drawn to scale in two stacks", "tools": ["tool-ctrl", "photo-ctrl", "stack-ctrl", "filament-ctrl"]},
+    {"id": "label", "name": "Label it", "say": "So everything can find its way back.", "alt": "A printed label for a trim router box", "tools": ["box-ctrl", "bin-ctrl", "file-ctrl", "cable-ctrl", "icon-ctrl"]},
+    {"id": "print", "name": "Print it", "say": "Bins and parts, without learning CAD.", "alt": "A bin shaped to hold a pair of pliers", "tools": ["trace-ctrl", "grid-ctrl", "support-free"]},
+    {"id": "review", "name": "Review it", "say": "Mark up drawings, and get answers.", "alt": "A floor plan with a red cloud around the kitchen island", "tools": ["loop", "redline"]},
+    {"id": "control", "name": "Control it", "say": "Real buttons for the software you use.", "alt": "A small touch screen with a talk button", "tools": ["cyd-case", "esp-ctrl", "cyd-flow-ctrl", "cyd-media-ctrl", "cyd-claude-ctrl", "corsair-ctrl"]},
+    {"id": "plan", "name": "Plan it", "say": "What to do next.", "alt": "A short list of things to do today", "tools": ["next-ctrl"]}
+  ],
+  "tools": {
+    "tool-ctrl": {"name": "Tool Ctrl", "short": "What's in each box", "say": "Every tool box you own, and what's in it.", "needs": "A browser", "status": "Beta", "with": ["photo-ctrl", "stack-ctrl", "box-ctrl"]},
+    "photo-ctrl": {"name": "Photo Ctrl", "short": "Fill it from photos", "say": "Photograph your boxes and your own Claude reads what's inside.", "needs": "Claude Code and a private GitHub repo", "status": "Beta", "with": ["tool-ctrl"]},
+    "stack-ctrl": {"name": "Stack Ctrl", "short": "Systainers, to scale", "say": "Your Systainers, stacked to scale.", "needs": "Boxes listed in Tool Ctrl", "status": "Beta", "with": ["tool-ctrl"]},
+    "filament-ctrl": {"name": "Filament Ctrl", "short": "Spools on hand", "say": "Filament on the shelf, and what's in the printer.", "needs": "A private GitHub repo", "status": "Beta", "with": []},
+    "box-ctrl": {"name": "Box Ctrl", "short": "Tool boxes", "say": "Labels for tool boxes, sized to the box you own.", "needs": "A Liene PixCut S1 or an office printer", "status": "Beta", "with": ["tool-ctrl", "icon-ctrl"]},
+    "bin-ctrl": {"name": "Bin Ctrl", "short": "Small hardware bins", "say": "Labels for small bins of screws, nuts and washers.", "needs": "A Liene PixCut S1, a NIIMBOT D11 or any printer", "status": "Beta", "with": []},
+    "file-ctrl": {"name": "File Ctrl", "short": "File drawers", "say": "Drawer labels for file cabinets.", "needs": "A Liene PixCut S1 (tested) or any printer", "status": "Beta", "with": ["icon-ctrl"]},
+    "cable-ctrl": {"name": "Cable Ctrl", "short": "Cables", "say": "Fold-over flags that name your cables.", "needs": "A Liene PixCut S1", "status": "Beta", "with": []},
+    "icon-ctrl": {"name": "Icon Ctrl", "short": "Tool icons", "say": "Tool icons drawn to read on a label.", "needs": "A browser", "status": "Beta", "with": ["box-ctrl", "file-ctrl"]},
+    "trace-ctrl": {"name": "Trace Ctrl", "short": "Photo to outline", "say": "A photo of a tool in, a true-size outline out.", "needs": "A photo of the tool, or a phone to take one", "status": "Early test", "with": ["grid-ctrl"]},
+    "grid-ctrl": {"name": "Grid Ctrl", "short": "Outline to bin", "say": "Gridfinity bins shaped to your tools, with no CAD.", "needs": "A 3D printer", "status": "Early test", "with": ["trace-ctrl"]},
+    "support-free": {"name": "Support-free library", "url": "SupportFree-know/", "short": "Prints without supports", "say": "19 ways to design a 3D print that needs no supports.", "needs": "A browser", "status": "Library", "with": []},
+    "loop": {"name": "WOODWERD Loop", "url": "REDLINE/loop/", "short": "Review with Claude", "say": "Mark up a drawing set. Claude answers every markup and draws the next revision.", "needs": "Your own Claude", "status": "Beta", "with": ["redline", "corsair-ctrl"]},
+    "redline": {"name": "Redline Ctrl", "url": "REDLINE/", "short": "Mark up a PDF", "say": "Mark up a PDF in your browser. Nothing is uploaded.", "needs": "A browser", "status": "Beta", "with": ["loop"]},
+    "cyd-case": {"name": "Ctrl Case", "short": "The printed case", "say": "The printed case that holds the small touch screen.", "needs": "A 3D printer and a Cheap Yellow Display", "status": "Released", "with": ["cyd-flow-ctrl", "cyd-media-ctrl", "cyd-claude-ctrl"]},
+    "esp-ctrl": {"name": "ESP Ctrl", "short": "Loads the screen", "say": "Load a tool onto the screen from your browser.", "needs": "Chrome or Edge on a computer, and the board", "status": "Stable", "with": ["cyd-flow-ctrl", "cyd-media-ctrl", "cyd-claude-ctrl"]},
+    "cyd-flow-ctrl": {"name": "Flow Ctrl", "short": "Dictation button", "say": "A talk button for Wispr Flow dictation.", "needs": "A Cheap Yellow Display", "status": "Released", "with": ["cyd-case", "esp-ctrl"]},
+    "cyd-media-ctrl": {"name": "Media Ctrl", "short": "Media remote", "say": "A desk remote for music and video.", "needs": "A Cheap Yellow Display", "status": "Beta", "with": ["cyd-case", "esp-ctrl"]},
+    "cyd-claude-ctrl": {"name": "Claude Ctrl", "short": "Talk to Claude", "say": "A talk button for Claude. Unofficial.", "needs": "A Cheap Yellow Display", "status": "Beta", "with": ["cyd-case", "esp-ctrl"]},
+    "corsair-ctrl": {"name": "Corsair Ctrl", "short": "Mac touch panel", "say": "A touch panel beside your Mac.", "needs": "A Mac and a Corsair XENEON EDGE", "status": "Beta", "with": ["loop"]},
+    "next-ctrl": {"name": "Next Ctrl", "short": "Today and tomorrow", "say": "What to work on next, typed in or said to Claude.", "needs": "A private GitHub repo", "status": "Beta", "with": []}
+  }
+}

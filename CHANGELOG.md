@@ -1,6 +1,12 @@
 # Changelog
 
-What changed on [WOODWERD Toolkit Guides](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
+What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
+
+## x0.1.0 · 2026-12-27
+- The front page now shows every tool, sorted by what you want to do: track, label, print, review, control or plan. Each one says what it does, what you need, how finished it is and which tools it works with.
+- Use them together shows the four places where one tool hands its work to the next.
+- The All WOODWERD tools menu uses the same six groups, in larger type, and lists Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library. CtrlClock is out until there is something to open.
+- Set up GitHub is unchanged.
 
 ## x0.0.4 · 2026-11-06
 - Set up GitHub no longer says one repo serves every tool. Tools that work together share a repo, and a tool that stands on its own gets its own. Each tool's guide says which.
