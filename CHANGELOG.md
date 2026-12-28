@@ -2,6 +2,11 @@
 
 What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
 
+## x0.1.4 · 2026-12-28
+- New guide: Photo to Gridfinity bin, from the photo to the print with Trace Ctrl and Grid Ctrl.
+- The front page's title says what the tools are for, so searches can find them.
+- A sitemap and robots.txt list every tool's site for search engines. Redline Ctrl and WOODWERD Loop are open to search now too.
+
 ## x0.1.3 · 2026-12-27
 - Know Tools joins Track it, on the front page and in the All WOODWERD tools menu.
 

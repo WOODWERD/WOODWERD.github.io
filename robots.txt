@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://woodwerd.github.io/sitemap.xml
+Sitemap: https://woodwerd.github.io/cyd-case/sitemap.xml
+Sitemap: https://woodwerd.github.io/cyd-flow-ctrl/sitemap.xml
+Sitemap: https://woodwerd.github.io/cyd-media-ctrl/sitemap.xml
+Sitemap: https://woodwerd.github.io/cyd-claude-ctrl/sitemap.xml
+Sitemap: https://woodwerd.github.io/corsair-ctrl/sitemap.xml

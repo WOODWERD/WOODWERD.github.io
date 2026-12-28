@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to make a Gridfinity bin from a photo of your tool, no CAD</title>
+<meta name="description" content="Turn a photo of a hand tool into a custom Gridfinity bin with two free browser tools: Trace Ctrl traces the outline, Grid Ctrl makes the STL or Bambu Studio file. No CAD and no account.">
+<link rel="canonical" href="https://woodwerd.github.io/photo-to-gridfinity-bin.html">
+<meta property="og:title" content="How to make a Gridfinity bin from a photo of your tool, no CAD">
+<meta property="og:description" content="Two free browser tools: Trace Ctrl traces the outline, Grid Ctrl makes the file to print.">
+<meta property="og:url" content="https://woodwerd.github.io/photo-to-gridfinity-bin.html">
+<meta property="og:image" content="https://woodwerd.github.io/img/print.webp">
+<meta name="theme-color" content="#141311">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("woodwerd.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="bench">
+<!--STRIP-->
+
+<header class="top">
+  <div class="brand">
+    <h1>Photo to Gridfinity bin</h1>
+    <span class="by">A bin shaped to your tool, with no CAD</span>
+    <span class="by mono">· x0.1.4</span>
+  </div>
+  <div class="leds">
+    <a href="./" class="guidelink">All tools</a>
+    <!--THEME-->
+  </div>
+</header>
+
+<div class="guide">
+  <nav aria-label="On this page">
+    <a href="#short">The short answer</a>
+    <a href="#need">What you need</a>
+    <a href="#photo">1. Take the photo</a>
+    <a href="#trace">2. Trace it</a>
+    <a href="#bin">3. Shape the bin</a>
+    <a href="#print">4. Print it</a>
+    <a href="#other">Not using Gridfinity?</a>
+    <a href="#limits">What to check</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <div>
+    <section id="short"><h2>How do I make a Gridfinity bin from a photo of my tool?</h2>
+      <p>Take a photo of the tool from above. Open it in <a href="https://woodwerd.github.io/trace-ctrl/">Trace Ctrl</a>, which traces the tool's outline at true size. Then press <b>Make a bin</b>. The outline opens in <a href="https://woodwerd.github.io/grid-ctrl/">Grid Ctrl</a>, where you choose the size, depth and finger access, and download a file to print.</p>
+      <p>Both are free and open source, and both run in your browser. There's no CAD, nothing to install and no account.</p>
+      <div class="shot"><img src="img/print.webp" width="892" height="428" alt="A Gridfinity bin shaped to hold a pair of pliers"></div>
+    </section>
+
+    <section id="need"><h2>What you need</h2>
+      <ul class="plain">
+        <li>A phone or camera, and the tool.</li>
+        <li>A ruler or calipers.</li>
+        <li>A 3D printer. Grid Ctrl knows the plate sizes of 15 Bambu Lab printers, and makes an STL for any other.</li>
+        <li>Best results: the <a href="https://woodwerd.github.io/trace-ctrl/photo-sheet.pdf">printed photo sheet</a>, on Letter paper. It sizes the tool for you, and it's how you trace several tools in one photo.</li>
+      </ul>
+    </section>
+
+    <section id="photo"><h2>1. Take the photo</h2>
+      <ol>
+        <li>Print the photo sheet at 100% and put it on the floor. Lay the tool inside the four corner marks. No sheet? Lay one tool on a plain surface it stands out from.</li>
+        <li>For a set, such as screwdrivers, lay the tools side by side with a finger's width between them.</li>
+        <li>Hold the phone flat at belly height, straight above, and zoom in until the sheet fills the picture. Up close, a thick tool looks bigger than it is.</li>
+        <li>Use soft light, and keep your own shadow off the sheet.</li>
+      </ol>
+    </section>
+
+    <section id="trace"><h2>2. Trace it in Trace Ctrl</h2>
+      <ol>
+        <li>Open <a href="https://woodwerd.github.io/trace-ctrl/">Trace Ctrl</a> and choose the photo. Turn, straighten or crop it if you like, then trace it.</li>
+        <li>Check the edge. The Shadow slider lets go of a shadow, and Add and Erase fix the rest with a brush.</li>
+        <li>Type the length, width and thickness you measured. The length sets the scale.</li>
+        <li>Name the tool and press <b>Make a bin</b>.</li>
+      </ol>
+      <p>The <a href="https://woodwerd.github.io/trace-ctrl/guide.html">Trace Ctrl guide</a> covers long tools, rubber bands and symmetry.</p>
+    </section>
+
+    <section id="bin"><h2>3. Shape the bin in Grid Ctrl</h2>
+      <ol>
+        <li>Choose your printer in Setup, once.</li>
+        <li>Check the box size. Grid Ctrl starts with the smallest bin that holds the tool with room for your fingers.</li>
+        <li>Set the depth: half in, two thirds in, level with the top, or anything between.</li>
+        <li>Set the offset, which is the gap around the tool. Start at 0.5 mm. Go up if the tool binds and down if it rattles.</li>
+        <li>Choose finger access: one grip, two grips, or a deeper end you press to tip the tool up.</li>
+        <li>Add a stacking lip or magnet holes if you want them.</li>
+      </ol>
+      <p>One bin holds up to 24 tools side by side, each in its own pocket. The <a href="https://woodwerd.github.io/grid-ctrl/guide.html">Grid Ctrl guide</a> has the details.</p>
+    </section>
+
+    <section id="print"><h2>4. Print it</h2>
+      <p>Download a Bambu Studio project set up for your printer, or an STL for any other slicer. The bin needs no supports. Print a small tool first, to find the offset you like.</p>
+    </section>
+
+    <section id="other"><h2>Not using Gridfinity?</h2>
+      <p>Trace Ctrl also saves the outline as a true-size SVG or DXF, for shadow boards, foam inserts, laser cutters and CAD. It adds no gap, so add your own when you cut the pocket.</p>
+      <p>Someone may have traced your tool already. Look in <a href="https://woodwerd.github.io/tool-profiles/">Tool Profiles</a>, a shared library that is new and still filling up.</p>
+    </section>
+
+    <section id="limits"><h2>What to check</h2>
+      <p>Trace Ctrl and Grid Ctrl are early test versions.</p>
+      <ul class="plain">
+        <li>Check the outline against a ruler before you print.</li>
+        <li>Only one test print of a bin has been made so far, and its fit hasn't been recorded.</li>
+        <li>The pocket has straight walls and a flat floor. It follows the tool's outline, not its shape from the side.</li>
+        <li>Without the photo sheet, a dark tool on a dark bench traces badly.</li>
+      </ul>
+    </section>
+
+    <section id="questions"><h2>Questions</h2>
+      <table class="tbl">
+        <tr><th scope="row">Is it free?</th><td>Yes. The code is open source under AGPL-3.0, on <a href="https://github.com/WOODWERD/trace-ctrl">GitHub</a>. The bins you make are yours.</td></tr>
+        <tr><th scope="row">Is my photo uploaded?</th><td>No. Tracing happens on your device. The photo leaves it only if you connect your own private GitHub repo and save it there.</td></tr>
+        <tr><th scope="row">Do I need GitHub?</th><td>No. It's optional, for keeping your tools and bins on every device. <a href="github.html">Set up GitHub</a> shows how.</td></tr>
+        <tr><th scope="row">Does it work on a phone?</th><td>Yes. Both run in a phone's browser. You can set up a bin there and print it from your computer.</td></tr>
+        <tr><th scope="row">I have an SVG already</th><td>Skip Trace Ctrl. Grid Ctrl opens an SVG sized in millimeters.</td></tr>
+      </table>
+    </section>
+  </div>
+</div>
+
+<!--FOOTER-->
+</div>
+<script src="chrome.js"></script>
+</body>
+</html>

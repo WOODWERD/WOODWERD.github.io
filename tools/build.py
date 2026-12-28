@@ -65,10 +65,17 @@ mark = open(os.path.join(HERE, "mark.svg.txt"), encoding="utf8").read()
 mark = re.sub(r"\s*\n\s*", "", mark).replace('class="wwmark"', 'class="wwmark" aria-hidden="true"').replace(' role="img" aria-label="WOODWERD Design"', "")
 
 if __name__ == "__main__":
-    pages = ("index", "github")
+    pages = ("index", "github", "photo-to-gridfinity-bin")
     for name in pages:
         page = open(f"tools/{name}.src.html", encoding="utf8").read()
         for key, block in blocks.items():
             page = page.replace(f"<!--{key}-->", block)
         open(f"{name}.html", "w", encoding="utf8").write(page.replace("<!--MARK-->", mark))
-    print("wrote " + ", ".join(f"{p}.html" for p in pages))
+    # Search engines look for these two at the root of the address, so they cover every tool's site.
+    own = [BASE] + [f"{BASE}{p}.html" for p in pages[1:]]
+    theirs = [u for k in listed for u in [url(k)] + [url(k) + g for g in tools[k].get("pages", [])]]
+    rows = "".join(f"  <url><loc>{e(u)}</loc></url>\n" for u in own + theirs)
+    open("sitemap.xml", "w", encoding="utf8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n')
+    docs = "".join(f"Sitemap: {url(k)}sitemap.xml\n" for k in listed if tools[k].get("sitemap"))
+    open("robots.txt", "w", encoding="utf8").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n{docs}")
+    print("wrote sitemap.xml, robots.txt, " + ", ".join(f"{p}.html" for p in pages))
