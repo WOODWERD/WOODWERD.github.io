@@ -2,6 +2,9 @@
 
 What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
 
+## x0.1.2 · 2026-12-27
+- Tool Profiles joins Print it, on the front page and in the All WOODWERD tools menu.
+
 ## x0.1.1 · 2026-12-27
 - Set up GitHub lists all 11 tools that can use a repo of yours, with what each one keeps there. It listed two.
 - It no longer says every tool works without GitHub. Photo Ctrl, Filament Ctrl and Next Ctrl need a repo.

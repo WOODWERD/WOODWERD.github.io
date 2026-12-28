@@ -2,7 +2,7 @@
   "jobs": [
     {"id": "track", "name": "Track it", "say": "What you own, and where it is.", "alt": "Six tool boxes drawn to scale in two stacks", "tools": ["tool-ctrl", "photo-ctrl", "stack-ctrl", "filament-ctrl"]},
     {"id": "label", "name": "Label it", "say": "So everything can find its way back.", "alt": "A printed label for a trim router box", "tools": ["box-ctrl", "bin-ctrl", "file-ctrl", "cable-ctrl", "icon-ctrl"]},
-    {"id": "print", "name": "Print it", "say": "Bins and parts, without learning CAD.", "alt": "A bin shaped to hold a pair of pliers", "tools": ["trace-ctrl", "grid-ctrl", "support-free"]},
+    {"id": "print", "name": "Print it", "say": "Bins and parts, without learning CAD.", "alt": "A bin shaped to hold a pair of pliers", "tools": ["trace-ctrl", "grid-ctrl", "tool-profiles", "support-free"]},
     {"id": "review", "name": "Review it", "say": "Mark up drawings, and get answers.", "alt": "A floor plan with a red cloud around the kitchen island", "tools": ["loop", "redline"]},
     {"id": "control", "name": "Control it", "say": "Real buttons for the software you use.", "alt": "A small touch screen with a talk button", "tools": ["cyd-case", "esp-ctrl", "cyd-flow-ctrl", "cyd-media-ctrl", "cyd-claude-ctrl", "corsair-ctrl"]},
     {"id": "plan", "name": "Plan it", "say": "What to do next.", "alt": "A short list of things to do today", "tools": ["next-ctrl"]}
@@ -17,8 +17,9 @@
     "file-ctrl": {"name": "File Ctrl", "short": "File drawers", "say": "Drawer labels for file cabinets.", "needs": "A Liene PixCut S1 (tested) or any printer", "status": "Beta", "with": ["icon-ctrl"]},
     "cable-ctrl": {"name": "Cable Ctrl", "short": "Cables", "say": "Fold-over flags that name your cables.", "needs": "A Liene PixCut S1", "status": "Beta", "with": []},
     "icon-ctrl": {"name": "Icon Ctrl", "short": "Tool icons", "say": "Tool icons drawn to read on a label.", "needs": "A browser", "status": "Beta", "with": ["box-ctrl", "file-ctrl"]},
-    "trace-ctrl": {"name": "Trace Ctrl", "short": "Photo to outline", "say": "A photo of a tool in, a true-size outline out.", "needs": "A photo of the tool, or a phone to take one", "status": "Early test", "with": ["grid-ctrl"]},
-    "grid-ctrl": {"name": "Grid Ctrl", "short": "Outline to bin", "say": "Gridfinity bins shaped to your tools, with no CAD.", "needs": "A 3D printer", "status": "Early test", "with": ["trace-ctrl"]},
+    "trace-ctrl": {"name": "Trace Ctrl", "short": "Photo to outline", "say": "A photo of a tool in, a true-size outline out.", "needs": "A photo of the tool, or a phone to take one", "status": "Early test", "with": ["grid-ctrl", "tool-profiles"]},
+    "grid-ctrl": {"name": "Grid Ctrl", "short": "Outline to bin", "say": "Gridfinity bins shaped to your tools, with no CAD.", "needs": "A 3D printer", "status": "Early test", "with": ["trace-ctrl", "tool-profiles"]},
+    "tool-profiles": {"name": "Tool Profiles", "short": "Find yours, or add one", "say": "A shared library of tool profiles, traced by the people who own the tools. Find yours and make a bin, or add one.", "needs": "A browser", "status": "Library", "with": ["trace-ctrl", "grid-ctrl"]},
     "support-free": {"name": "Support-free library", "url": "SupportFree-know/", "short": "Prints without supports", "say": "19 ways to design a 3D print that needs no supports.", "needs": "A browser", "status": "Library", "with": []},
     "loop": {"name": "WOODWERD Loop", "url": "REDLINE/loop/", "short": "Review with Claude", "say": "Mark up a drawing set. Claude answers every markup and draws the next revision.", "needs": "Your own Claude", "status": "Beta", "with": ["redline", "corsair-ctrl"]},
     "redline": {"name": "Redline Ctrl", "url": "REDLINE/", "short": "Mark up a PDF", "say": "Mark up a PDF in your browser. Nothing is uploaded.", "needs": "A browser", "status": "Beta", "with": ["loop"]},
