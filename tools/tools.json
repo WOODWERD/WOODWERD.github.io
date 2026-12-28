@@ -1,6 +1,6 @@
 {
   "jobs": [
-    {"id": "track", "name": "Track it", "say": "What you own, and where it is.", "alt": "Six tool boxes drawn to scale in two stacks", "tools": ["tool-ctrl", "photo-ctrl", "stack-ctrl", "filament-ctrl"]},
+    {"id": "track", "name": "Track it", "say": "What you own, and where it is.", "alt": "Six tool boxes drawn to scale in two stacks", "tools": ["tool-ctrl", "photo-ctrl", "stack-ctrl", "filament-ctrl", "know-tools"]},
     {"id": "label", "name": "Label it", "say": "So everything can find its way back.", "alt": "A printed label for a trim router box", "tools": ["box-ctrl", "bin-ctrl", "file-ctrl", "cable-ctrl", "icon-ctrl"]},
     {"id": "print", "name": "Print it", "say": "Bins and parts, without learning CAD.", "alt": "A bin shaped to hold a pair of pliers", "tools": ["trace-ctrl", "grid-ctrl", "tool-profiles", "support-free"]},
     {"id": "review", "name": "Review it", "say": "Mark up drawings, and get answers.", "alt": "A floor plan with a red cloud around the kitchen island", "tools": ["loop", "redline"]},
@@ -12,6 +12,7 @@
     "photo-ctrl": {"name": "Photo Ctrl", "short": "Fill it from photos", "say": "Photograph your boxes and your own Claude reads what's inside.", "needs": "Claude Code and a private GitHub repo", "status": "Beta", "with": ["tool-ctrl"]},
     "stack-ctrl": {"name": "Stack Ctrl", "short": "Systainers, to scale", "say": "Your Systainers, stacked to scale.", "needs": "Boxes listed in Tool Ctrl", "status": "Beta", "with": ["tool-ctrl"]},
     "filament-ctrl": {"name": "Filament Ctrl", "short": "Spools on hand", "say": "Filament on the shelf, and what's in the printer.", "needs": "A private GitHub repo", "status": "Beta", "with": []},
+    "know-tools": {"name": "Know Tools", "short": "Use them right", "say": "How to use KNIPEX hand tools correctly, job by job, for people and AI agents. Independent, not from KNIPEX.", "needs": "A browser", "status": "Library", "with": []},
     "box-ctrl": {"name": "Box Ctrl", "short": "Tool boxes", "say": "Labels for tool boxes, sized to the box you own.", "needs": "A Liene PixCut S1 or an office printer", "status": "Beta", "with": ["tool-ctrl", "icon-ctrl"]},
     "bin-ctrl": {"name": "Bin Ctrl", "short": "Small hardware bins", "say": "Labels for small bins of screws, nuts and washers.", "needs": "A Liene PixCut S1, a NIIMBOT D11 or any printer", "status": "Beta", "with": []},
     "file-ctrl": {"name": "File Ctrl", "short": "File drawers", "say": "Drawer labels for file cabinets.", "needs": "A Liene PixCut S1 (tested) or any printer", "status": "Beta", "with": ["icon-ctrl"]},
