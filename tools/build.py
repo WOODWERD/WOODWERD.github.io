@@ -14,7 +14,8 @@ url = lambda key: BASE + tools[key].get("url", key + "/")
 
 MENU_CSS = """<style>
 .toolmenu.jobs{box-sizing:border-box;position:absolute;z-index:60;top:calc(100% + 8px);right:0;left:auto;width:min(720px,calc(100vw - 42px));max-width:none;max-height:86vh;overflow-y:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:13px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:16px 18px;text-align:left}
-.toolmenu.jobs .groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px}
+.toolmenu.jobs .groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;grid-template-rows:auto auto 1fr}
+.toolmenu.jobs .groups>div:nth-child(5){grid-row:span 2}
 .toolmenu.jobs h2{margin:0 0 4px;padding:0 0 5px;font-size:14px;line-height:1.4;font-weight:600;letter-spacing:0;text-transform:none;color:var(--accent-text);border-bottom:1px solid var(--accent)}
 .toolmenu.jobs .groups ul{list-style:none;margin:0;padding:0;gap:0}
 .toolmenu.jobs .groups ul li{margin:0;padding:0}
@@ -25,7 +26,7 @@ MENU_CSS = """<style>
 .toolmenu.jobs .here b::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:50%;background:var(--accent);vertical-align:.12em}
 .toolmenu.jobs small{display:block;font-size:13px;font-weight:400;color:var(--soft,var(--ink-soft))}
 .toolmenu.jobs .every{display:block;margin-top:14px;padding:10px 0 2px;border-top:1px solid var(--line)}
-@media (max-width:767px){details:has(>.toolmenu.jobs){position:static}.toolmenu.jobs{left:0;right:0;width:auto;max-height:80vh;padding:14px 16px}.toolmenu.jobs .groups{grid-template-columns:minmax(0,1fr);gap:10px}.toolmenu.jobs ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.toolmenu.jobs small{display:none}.toolmenu.jobs .groups ul li.here{padding:0}.toolmenu.jobs a,.toolmenu.jobs .here b{min-height:44px;display:flex;align-items:center}.toolmenu.jobs a{padding:0}}
+@media (max-width:767px){details:has(>.toolmenu.jobs){position:static}.toolmenu.jobs{left:0;right:0;width:auto;max-height:80vh;padding:14px 16px}.toolmenu.jobs .groups{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:10px}.toolmenu.jobs .groups>div:nth-child(5){grid-row:auto}.toolmenu.jobs ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.toolmenu.jobs small{display:none}.toolmenu.jobs .groups ul li.here{padding:0}.toolmenu.jobs a,.toolmenu.jobs .here b{min-height:44px;display:flex;align-items:center}.toolmenu.jobs a{padding:0}}
 </style>"""
 
 def menu(here=None):

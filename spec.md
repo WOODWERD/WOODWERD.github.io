@@ -1,6 +1,6 @@
 # WOODWERD Toolkit site — spec
 
-Project code **WG**. x0.1.3, 2026-12-27.
+Project code **WG**. x0.1.5, 2026-12-29.
 
 ## 1. Brief
 Drew, 2026-11-06: the reference for setting up a private GitHub repo "should just be in a WOODWERD info page (and not necessarily buried under one or the other)." Box Ctrl, Tool Ctrl and soon File Ctrl each sync to a person's own private repo. The step-by-step page lived on Box Ctrl's site, which made other tools' docs lean on Box Ctrl.
@@ -17,7 +17,7 @@ Drew, 2026-11-06: the reference for setting up a private GitHub repo "should jus
 | WG-R7 | WOODWERD Digital Draft 2: toolkit strip, product header, content, footer mark; spec tokens in both themes; bundled fonts; three-state theme. As a docs surface it has no live status. No "You are here" in All tools, since the site isn't a tool. |
 | WG-R8 | Links for reading go to `woodwerd.github.io` pages, never to repos, and never to a private repo. |
 | WG-R9 | Plain pages. The only script is the theme switch and closing the All tools menu. No analytics and no network requests beyond the page's own files. |
-| WG-R10 | The front page lists every tool a visitor can open, in six groups by job: Track, Label, Print, Review, Control, Plan. Drew chose By job, 2026-12-27. |
+| WG-R10 | The front page lists every tool a visitor can open, in seven groups by job: Track, Label, Print, Review, Control, Plan, Know. Drew chose By job, 2026-12-27, and added Know it, 2026-12-29. |
 | WG-R11 | `tools/tools.json` is the one list of tools. The front page and the All WOODWERD tools menu are both built from it, and the menu block carries its own styles so it looks the same in every tool. |
 
 ## 3. Open questions

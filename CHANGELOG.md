@@ -2,6 +2,9 @@
 
 What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
 
+## x0.1.5 · 2026-12-29
+- Know it is a new group for guides, on the front page and in the All WOODWERD tools menu. Know Tools moved there from Track it.
+
 ## x0.1.4 · 2026-12-28
 - New guide: Photo to Gridfinity bin, from the photo to the print with Trace Ctrl and Grid Ctrl.
 - The front page's title says what the tools are for, so searches can find them.
