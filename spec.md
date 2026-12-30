@@ -1,6 +1,6 @@
 # WOODWERD Toolkit site — spec
 
-Project code **WG**. x0.1.5, 2026-12-29.
+Project code **WG**. x0.1.6, 2026-12-29.
 
 ## 1. Brief
 Drew, 2026-11-06: the reference for setting up a private GitHub repo "should just be in a WOODWERD info page (and not necessarily buried under one or the other)." Box Ctrl, Tool Ctrl and soon File Ctrl each sync to a person's own private repo. The step-by-step page lived on Box Ctrl's site, which made other tools' docs lean on Box Ctrl.

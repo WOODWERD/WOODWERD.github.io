@@ -2,6 +2,9 @@
 
 What changed on [the WOODWERD Toolkit site](https://woodwerd.github.io/), newest first. Versions are x-numbers while the site is new.
 
+## x0.1.6 · 2026-12-29
+- The Support-free library is now the first topic of Know 3D Printing, a new guide under Know it, on the front page and in the All WOODWERD tools menu. The old address forwards to it.
+
 ## x0.1.5 · 2026-12-29
 - Know it is a new group for guides, on the front page and in the All WOODWERD tools menu. Know Tools moved there from Track it.
 
